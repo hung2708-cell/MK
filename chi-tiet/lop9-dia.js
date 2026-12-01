@@ -13,7 +13,7 @@
 - <b>Quy mô và gia tăng dân số:</b>
 ! Việt Nam là nước <b>đông dân</b>: năm 2021 có khoảng $98{,}5\text{ triệu}$ người (đứng thứ 3 Đông Nam Á sau In-đô-nê-xi-a, Phi-líp-pin; đứng thứ 15 thế giới).
 - <b>Tỉ lệ gia tăng dân số tự nhiên</b> có xu hướng <b>giảm</b> rõ rệt (từ $1{,}36\%$ năm 2000 xuống còn khoảng $0{,}93\%$ năm 2021), nhưng do quy mô dân số lớn nên mỗi năm dân số nước ta vẫn tăng thêm khoảng gần 1 triệu người.
-! $\text{Tỉ lệ gia tăng tự nhiên } (T_g) = \text{Tỉ suất sinh thô } (S) - \text{Tỉ suất tử thô } (T)$ (đơn vị: $\text{\%}$ hoặc $\text{\textperthousand}$, chú ý $1\% = 10\text{\textperthousand}$).
+! $\text{Tỉ lệ gia tăng tự nhiên } (T_g) = \text{Tỉ suất sinh thô } (S) - \text{Tỉ suất tử thô } (T)$ (đơn vị: $\text{\%}$ hoặc $\text{\text{‰}}$, chú ý $1\% = 10\text{\text{‰}}$).
 - <b>Cơ cấu dân số theo nhóm tuổi:</b> đang chuyển dịch theo hướng <b>già hoá dân số</b>: tỉ lệ nhóm tuổi $0\text{–}14$ giảm dần, nhóm tuổi $15\text{–}64$ chiếm tỉ trọng cao nhất (nước ta đang trong thời kì <b>cơ cấu dân số vàng</b>), nhóm tuổi từ 65 trở lên tăng nhanh.
 | Nhóm tuổi | Xu hướng biến đổi (1999 – 2021) | Ý nghĩa kinh tế – xã hội |
 | Dưới 15 tuổi ($0\text{–}14$) | Giảm mạnh (từ $33{,}1\%$ xuống $24{,}1\%$) | Giảm áp lực giáo dục phổ thông trong tương lai |
@@ -22,8 +22,8 @@
 - <b>Cơ cấu dân số theo giới tính:</b> Tỉ số giới tính của dân số nước ta khá cân bằng (khoảng $99{,}4\text{ nam}/100\text{ nữ}$ năm 2021), nhưng <b>tỉ số giới tính khi sinh</b> đang ở mức cao (khoảng $112\text{ bé trai}/100\text{ bé gái}$ năm 2021), gây nguy cơ mất cân bằng giới tính trong tương lai.
 ! $\text{Tỉ số giới tính} = \dfrac{\text{Số nam}}{\text{Số nữ}} \times 100$ (đơn vị: $\text{nam}/100\text{ nữ}$).
 ### 2. Ví dụ minh hoạ
-?? Năm 2021, Việt Nam có tỉ suất sinh thô là $15{,}7\text{\textperthousand}$ và tỉ suất tử thô là $6{,}4\text{\textperthousand}$. Tính tỉ lệ gia tăng dân số tự nhiên của nước ta năm 2021 theo đơn vị phần trăm ($\%$).
-=> Áp dụng công thức: $T_g = S - T = 15{,}7 - 6{,}4 = 9{,}3\text{\textperthousand}$.
+?? Năm 2021, Việt Nam có tỉ suất sinh thô là $15{,}7\text{\text{‰}}$ và tỉ suất tử thô là $6{,}4\text{\text{‰}}$. Tính tỉ lệ gia tăng dân số tự nhiên của nước ta năm 2021 theo đơn vị phần trăm ($\%$).
+=> Áp dụng công thức: $T_g = S - T = 15{,}7 - 6{,}4 = 9{,}3\text{\text{‰}}$.
 => Đổi từ phần nghìn sang phần trăm (chia cho 10): $9{,}3 : 10 = 0{,}93\%$.
 => Vậy tỉ lệ gia tăng dân số tự nhiên năm 2021 là $0{,}93\%$.
 ?? Năm 2021, dân số Việt Nam là $98{,}5\text{ triệu}$ người, trong đó dân số nam là $49{,}1\text{ triệu}$ người. Tính số dân nữ và tỉ số giới tính của nước ta năm 2021 (làm tròn đến 1 chữ số thập phân).
@@ -36,11 +36,11 @@
 => Hệ quả: trong tương lai sẽ thừa nam, thiếu nữ ở độ tuổi kết hôn; kéo theo bất ổn xã hội và ảnh hưởng đến cơ cấu lao động.
 => Giải pháp: đẩy mạnh tuyên truyền bình đẳng giới, xoá bỏ tư tưởng trọng nam khinh nữ; nghiêm cấm hành vi lựa chọn giới tính thai nhi dưới mọi hình thức.
 ### 3. Lỗi hay gặp
-x Quên đổi đơn vị giữa phần nghìn ($\text{\textperthousand}$) và phần trăm ($\%$) khi tính tỉ lệ gia tăng dân số tự nhiên: $S - T$ ra $\text{\textperthousand}$ phải chia 10 mới ra $\%$.
+x Quên đổi đơn vị giữa phần nghìn ($\text{\text{‰}}$) và phần trăm ($\%$) khi tính tỉ lệ gia tăng dân số tự nhiên: $S - T$ ra $\text{\text{‰}}$ phải chia 10 mới ra $\%$.
 x Nhầm lẫn giữa "tỉ số giới tính chung" (khá cân bằng, khoảng $99{,}4$) và "tỉ số giới tính khi sinh" (mất cân bằng cao, khoảng $112$).
 x Cho rằng tỉ lệ gia tăng dân số giảm đồng nghĩa với tổng số dân giảm. Đúng: tổng số dân vẫn <b>tăng</b>, chỉ là tốc độ tăng chậm lại.
 ### 4. Mẹo nhớ
-> Công thức nhớ nhanh: <b>Gia tăng tự nhiên = Sinh − Tử</b> (đổi $\text{\textperthousand} \rightarrow \%$ thì chia 10).
+> Công thức nhớ nhanh: <b>Gia tăng tự nhiên = Sinh − Tử</b> (đổi $\text{\text{‰}} \rightarrow \%$ thì chia 10).
 > Cơ cấu tuổi Việt Nam: <b>Đang vàng – Chuyển già</b> (nhóm $15\text{–}64$ cao nhất, nhóm $\ge 65$ tăng nhanh).
 
 ## Bài 2. Phân bố dân cư và các loại hình quần cư

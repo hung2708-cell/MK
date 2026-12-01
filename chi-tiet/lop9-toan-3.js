@@ -212,7 +212,7 @@ x Nhầm số 1 là số nguyên tố, hoặc nhầm "lớn hơn 9" với "lớn
 ### 1. Lý thuyết trọng tâm
 - <b>Định nghĩa:</b> <b>Góc nội tiếp</b> là góc có <b>đỉnh nằm trên đường tròn</b> và <b>hai cạnh chứa hai dây cung</b> của đường tròn đó. Cung nằm bên trong góc gọi là <b>cung bị chắn</b>.
 ! <b>Định lí (số đo góc nội tiếp):</b> Trong một đường tròn, số đo của góc nội tiếp bằng <b>nửa số đo của cung bị chắn</b>.
-! Nếu $\widehat{AMB}$ là góc nội tiếp chắn cung $AB$ của đường tròn $(O)$ thì: $\widehat{AMB} = \dfrac{1}{2}\,\text{sđ}\overparen{AB} = \dfrac{1}{2}\widehat{AOB}$ (với $\overparen{AB}$ là cung nhỏ).
+! Nếu $\widehat{AMB}$ là góc nội tiếp chắn cung $AB$ của đường tròn $(O)$ thì: $\widehat{AMB} = \dfrac{1}{2}\,\text{sđ}\overset{\frown}{AB} = \dfrac{1}{2}\widehat{AOB}$ (với $\overset{\frown}{AB}$ là cung nhỏ).
 - <b>Các hệ quả quan trọng (trong một đường tròn hoặc hai đường tròn bằng nhau):</b>
 | Hệ quả | Nội dung | Ứng dụng thường gặp |
 | 1 | Các góc nội tiếp bằng nhau chắn các cung bằng nhau | Chứng minh hai cung (hoặc hai dây) bằng nhau |
@@ -222,9 +222,9 @@ x Nhầm số 1 là số nguyên tố, hoặc nhầm "lớn hơn 9" với "lớn
 - Nhắc lại: Số đo cung nhỏ bằng số đo góc ở tâm chắn cung đó; số đo cung lớn bằng $360^\circ$ trừ số đo cung nhỏ; số đo nửa đường tròn bằng $180^\circ$.
 ### 2. Ví dụ minh hoạ
 ?? Cho đường tròn $(O)$ và hai điểm $A, B$ thuộc đường tròn sao cho góc ở tâm $\widehat{AOB} = 110^\circ$. Lấy điểm $C$ trên cung lớn $AB$ và điểm $D$ trên cung nhỏ $AB$. Tính số đo các góc $\widehat{ACB}$ và $\widehat{ADB}$.
-=> Số đo cung nhỏ $AB$ bằng góc ở tâm chắn nó: $\text{sđ}\overparen{AmB} = \widehat{AOB} = 110^\circ$.
-=> Góc nội tiếp $\widehat{ACB}$ chắn cung nhỏ $AB$, nên $\widehat{ACB} = \dfrac{1}{2}\,\text{sđ}\overparen{AmB} = \dfrac{1}{2}\cdot 110^\circ = 55^\circ$.
-=> Số đo cung lớn $AB$ là: $\text{sđ}\overparen{AnB} = 360^\circ - 110^\circ = 250^\circ$.
+=> Số đo cung nhỏ $AB$ bằng góc ở tâm chắn nó: $\text{sđ}\overset{\frown}{AmB} = \widehat{AOB} = 110^\circ$.
+=> Góc nội tiếp $\widehat{ACB}$ chắn cung nhỏ $AB$, nên $\widehat{ACB} = \dfrac{1}{2}\,\text{sđ}\overset{\frown}{AmB} = \dfrac{1}{2}\cdot 110^\circ = 55^\circ$.
+=> Số đo cung lớn $AB$ là: $\text{sđ}\overset{\frown}{AnB} = 360^\circ - 110^\circ = 250^\circ$.
 => Góc nội tiếp $\widehat{ADB}$ chắn cung lớn $AB$, nên $\widehat{ADB} = \dfrac{1}{2}\cdot 250^\circ = 125^\circ$.
 ?? Cho đường tròn $(O)$ đường kính $AB = 10\text{ cm}$. Lấy điểm $C$ trên đường tròn sao cho $AC = 6\text{ cm}$. Tính độ dài $BC$ và số đo $\widehat{ACB}$.
 => Vì $AB$ là đường kính của $(O)$ nên góc nội tiếp $\widehat{ACB}$ chắn nửa đường tròn.
