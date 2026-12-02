@@ -4,7 +4,7 @@ Mỗi file `.js` trong thư mục `chi-tiet/` đăng kí một phần nội dung
 
 ```js
 (window.DETAIL_SRC = window.DETAIL_SRC || []).push({
-  key: '6|Toán',      // '<lớp>|<Tên môn đúng như trong sổ tay>' – Toán, Ngữ văn, Tiếng Anh, Vật lí, Hoá học, Sinh học, Lịch sử & Địa lí, Tin học, Công nghệ
+  key: '6|Toán',      // '<lớp>|<Tên môn đúng như trong sổ tay>' – Toán, Ngữ văn, Tiếng Anh, Vật lí, Hoá học, Sinh học, Lịch sử & Địa lí, Tin học, Công nghệ, Giáo dục công dân
   order: 1,           // thứ tự ghép các file cùng key
   text: String.raw`
 # Chương I. Tập hợp các số tự nhiên

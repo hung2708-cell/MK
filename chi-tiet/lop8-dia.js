@@ -8,17 +8,17 @@
 ### 1. Lý thuyết trọng tâm
 - <b>Vị trí địa lí:</b> Việt Nam nằm ở rìa phía đông bán đảo Đông Dương, gần trung tâm khu vực Đông Nam Á, tiếp giáp Biển Đông rộng lớn (thuộc Thái Bình Dương).
 - <b>Tiếp giáp:</b> Phía bắc giáp Trung Quốc; phía tây giáp Lào và Cam-pu-chia; phía đông và phía nam giáp Biển Đông. Trên biển, Việt Nam chung Biển Đông với nhiều quốc gia Đông Nam Á và Trung Quốc.
-! <b>Hệ tọa độ địa lí (các điểm cực trên đất liền):</b>
-| Điểm cực | Tọa độ | Địa danh hành chính |
-| Cực Bắc | $23^\circ23'\text{B}$ | Xã Lũng Cú, huyện Đồng Văn, tỉnh Hà Giang |
-| Cực Nam | $8^\circ34'\text{B}$ | Xã Đất Mũi, huyện Ngọc Hiển, tỉnh Cà Mau |
-| Cực Tây | $102^\circ09'\text{Đ}$ | Xã Sín Thầu, huyện Mường Nhé, tỉnh Điện Biên |
-| Cực Đông | $109^\circ28'\text{Đ}$ | Xã Vạn Thạnh, huyện Vạn Ninh, tỉnh Khánh Hòa |
+! <b>Hệ tọa độ địa lí (các điểm cực trên đất liền – cập nhật đơn vị hành chính 2 cấp từ năm 2025):</b>
+| Điểm cực | Tọa độ | Địa danh hành chính (từ 2025) |
+| Cực Bắc | $23^\circ23'\text{B}$ | Xã Lũng Cú, tỉnh Tuyên Quang *(trước 7/2025: Hà Giang)* |
+| Cực Nam | $8^\circ34'\text{B}$ | Xã Đất Mũi, tỉnh Cà Mau |
+| Cực Tây | $102^\circ09'\text{Đ}$ | Xã Sín Thầu, tỉnh Điện Biên |
+| Cực Đông | $109^\circ28'\text{Đ}$ | Xã Đại Lãnh, tỉnh Khánh Hòa *(khu vực Mũi Đôi – bán đảo Hòn Gốm)* |
 - Trên biển, lãnh thổ kéo dài tới khoảng vĩ tuyến $6^\circ50'\text{B}$ và từ khoảng kinh tuyến $101^\circ\text{Đ}$ đến trên $117^\circ20'\text{Đ}$.
 - Nước ta nằm hoàn toàn trong <b>múi giờ số 7</b> ($\text{UTC}+7$), hoàn toàn ở bán cầu Bắc và bán cầu Đông, trong vùng nội chí tuyến Bắc bán cầu.
 ! <b>Phạm vi lãnh thổ Việt Nam</b> là một khối thống nhất và toàn vẹn, gồm 3 bộ phận: <b>vùng đất</b>, <b>vùng biển</b> và <b>vùng trời</b>.
-- <b>Vùng đất:</b> Toàn bộ phần đất liền và các hải đảo, tổng diện tích khoảng $331\,344\text{ km}^2$ (theo Niên giám thống kê 2021). Đường biên giới trên đất liền dài hơn $4\,600\text{ km}$ (giáp Trung Quốc hơn $1\,400\text{ km}$, Lào gần $2\,100\text{ km}$, Cam-pu-chia hơn $1\,100\text{ km}$). Đường bờ biển dài $3\,260\text{ km}$ từ Móng Cái (Quảng Ninh) đến Hà Tiên (Kiên Giang), có 28/63 tỉnh, thành phố trực thuộc Trung ương giáp biển.
-- <b>Vùng biển:</b> Diện tích khoảng $1\text{ triệu km}^2$ trên Biển Đông, gồm 5 bộ phận (nội thủy, lãnh hải, vùng tiếp giáp lãnh hải, vùng đặc quyền kinh tế, thềm lục địa) cùng hàng nghìn đảo lớn nhỏ, trong đó có hai quần đảo xa bờ là <b>Hoàng Sa</b> (TP. Đà Nẵng) và <b>Trường Sa</b> (tỉnh Khánh Hòa).
+- <b>Vùng đất:</b> Toàn bộ phần đất liền và các hải đảo, tổng diện tích khoảng $331\,344\text{ km}^2$; theo Nghị quyết sắp xếp đơn vị hành chính năm 2025 (cập nhật theo Thông tư 17/2025/TT-BGDĐT), cả nước gồm <b>34 đơn vị hành chính cấp tỉnh</b> (<b>28 tỉnh</b> và <b>6 thành phố trực thuộc Trung ương</b>: Hà Nội, Hải Phòng, Huế, Đà Nẵng, TP. Hồ Chí Minh, Cần Thơ). Đường biên giới trên đất liền dài hơn $4\,600\text{ km}$ (giáp Trung Quốc hơn $1\,400\text{ km}$, Lào gần $2\,100\text{ km}$, Cam-pu-chia hơn $1\,100\text{ km}$). Đường bờ biển dài $3\,260\text{ km}$ từ Móng Cái (Quảng Ninh) đến Hà Tiên (An Giang), có <b>21/34 tỉnh, thành phố trực thuộc Trung ương giáp biển</b>.
+- <b>Vùng biển:</b> Diện tích khoảng $1\text{ triệu km}^2$ trên Biển Đông, gồm 5 bộ phận (nội thủy, lãnh hải, vùng tiếp giáp lãnh hải, vùng đặc quyền kinh tế, thềm lục địa) cùng hàng nghìn đảo lớn nhỏ, trong đó có hai quần đảo xa bờ là <b>Hoàng Sa</b> (Đặc khu Hoàng Sa – TP. Đà Nẵng) và <b>Trường Sa</b> (Đặc khu Trường Sa – tỉnh Khánh Hòa).
 - <b>Vùng trời:</b> Là khoảng không gian bao trùm lên trên lãnh thổ nước ta (trên đất liền xác định bằng biên giới, trên biển là ranh giới bên ngoài của lãnh hải và không gian các đảo).
 - <b>Ảnh hưởng của vị trí địa lí và phạm vi lãnh thổ đối với tự nhiên:</b>
 - Quy định thiên nhiên mang tính chất <b>nhiệt đới ẩm gió mùa</b>: nằm trong vùng nội chí tuyến nên nhận lượng bức xạ Mặt Trời lớn, nhiệt độ cao; nằm trong khu vực gió mùa châu Á nên có hai mùa gió rõ rệt; tiếp giáp Biển Đông rộng lớn nên có lượng mưa và độ ẩm lớn.
@@ -46,7 +46,8 @@ x Nhầm lẫn phạm vi lãnh thổ chỉ gồm phần đất liền, bỏ quê
 x Nhầm điểm cực Đông là mũi Cà Mau hoặc nhầm tỉnh của cực Tây (Điện Biên, không phải Lai Châu).
 x Đổi tỉ lệ bản đồ sai hàng số 0: $1\text{ km} = 100\,000\text{ cm}$ (5 chữ số 0), không phải $1\,000\text{ cm}$.
 ### 4. Mẹo nhớ
-> Bốn điểm cực đất liền: <b>Bắc – Hà Giang</b> ($23^\circ23'$), <b>Nam – Cà Mau</b> ($8^\circ34'$), <b>Tây – Điện Biên</b> ($102^\circ09'$), <b>Đông – Khánh Hòa</b> ($109^\circ28'$).
+> Bốn điểm cực đất liền (sau sáp nhập 2025): <b>Bắc – Tuyên Quang (Lũng Cú)</b> ($23^\circ23'$), <b>Nam – Cà Mau (Đất Mũi)</b> ($8^\circ34'$), <b>Tây – Điện Biên (Sín Thầu)</b> ($102^\circ09'$), <b>Đông – Khánh Hòa (Đại Lãnh)</b> ($109^\circ28'$).
+> Cả nước có <b>34 tỉnh, thành phố</b> (28 tỉnh + 6 TP trực thuộc TW), trong đó <b>21/34</b> giáp biển.
 > Tỉ lệ bản đồ: bỏ 5 số 0 ở mẫu số để đổi ngay từ $\text{cm}$ sang $\text{km}$ (VD: $1 : 6\,000\,000 \Rightarrow 1\text{ cm} = 60\text{ km}$).
 
 ## Bài 2. Địa hình Việt Nam
@@ -60,7 +61,7 @@ x Đổi tỉ lệ bản đồ sai hàng số 0: $1\text{ km} = 100\,000\text{ c
 | Khu vực | Đặc điểm nổi bật |
 | Vùng núi Đông Bắc | Nằm tả ngạn sông Hồng; chủ yếu đồi núi thấp, 4 cánh cung lớn chụm về Tam Đảo, mở ra phía bắc và đông; nhiều địa hình cac-xtơ. |
 | Vùng núi Tây Bắc | Giữa sông Hồng và sông Cả; địa hình cao nhất nước ta, hiểm trở; hướng Tây Bắc – Đông Nam (dãy Hoàng Liên Sơn); có các sơn nguyên đá vôi (Sơn La, Mộc Châu). |
-| Vùng núi Trường Sơn Bắc | Từ nam sông Cả đến dãy Bạch Mã; hướng Tây Bắc – Đông Nam; gồm các dãy núi song song, so le, cao ở hai đầu và thấp trũng ở giữa (vùng đá vôi Quảng Bình). |
+| Vùng núi Trường Sơn Bắc | Từ nam sông Cả đến dãy Bạch Mã; hướng Tây Bắc – Đông Nam; gồm các dãy núi song song, so le, cao ở hai đầu và thấp trũng ở giữa (vùng đá vôi Quảng Trị – khu vực Quảng Bình cũ). |
 | Vùng núi Trường Sơn Nam | Phía nam dãy Bạch Mã; gồm các khối núi cao (Kon Tum, Cực Nam Trung Bộ) và các cao nguyên xếp tầng phủ đất ba-dan rộng lớn (Tây Nguyên); sườn đông dốc, sườn tây thoải. |
 | Bán bình nguyên và đồi trung du | Chuyển tiếp giữa miền núi và đồng bằng; rõ nhất ở Đông Nam Bộ và rìa đồng bằng sông Hồng. |
 | Đồng bằng sông Hồng | Diện tích khoảng $15\,000\text{ km}^2$, do sông Hồng và sông Thái Bình bồi tụ; cao ở tây bắc, thấp dần ra biển; có hệ thống đê chống lũ chia đồng bằng thành trong đê và ngoài đê. |
@@ -83,7 +84,7 @@ x Đổi tỉ lệ bản đồ sai hàng số 0: $1\text{ km} = 100\,000\text{ c
 => Hạn chế: Địa hình cao, cắt xẻ mạnh gây khó khăn cho xây dựng giao thông vận tải và dễ xảy ra lũ quét, sạt lở đất vào mùa mưa.
 ?? Hãy giải thích vì sao ở vùng núi đá vôi nước ta thường hình thành nhiều hang động đẹp (như động Phong Nha, động Thiên Đường, hang Sửng Sốt)?
 => Do khí hậu nhiệt đới ẩm gió mùa có nhiệt độ cao và lượng mưa lớn quanh năm.
-=> Nước mưa hòa tan khí $\text{CO}_2$ tạo thành dung dịch có tính axit yếu, thấm qua các khe nứt của đá vôi ($\text{CaCO}_3$), hòa tan dần đá vôi trong hàng triệu năm tạo thành hệ thống hang động cac-xtơ và thạch nhũ kì vĩ.
+=> Nước mưa hòa tan khí $\text{CO}_2$ tạo thành dung dịch có tính acid yếu, thấm qua các khe nứt của đá vôi ($\text{CaCO}_3$), hòa tan dần đá vôi trong hàng triệu năm tạo thành hệ thống hang động cac-xtơ và thạch nhũ kì vĩ.
 ### 3. Lỗi hay gặp
 x Nhầm ranh giới giữa Đông Bắc và Tây Bắc: ranh giới là <b>sông Hồng</b> (không phải sông Đà).
 x Cho rằng đồng bằng duyên hải miền Trung rộng và bằng phẳng như hai đồng bằng châu thổ. Thực tế đồng bằng miền Trung nhỏ hẹp và bị chia cắt thành nhiều đồng bằng nhỏ.
@@ -104,10 +105,10 @@ x Quên tác động của con người khi trình bày đặc điểm chung c�
 | Năng lượng | Than nâu | Đồng bằng sông Hồng |
 | Năng lượng | Than bùn | Đồng bằng sông Cửu Long (U Minh) |
 | Năng lượng | Dầu mỏ, khí tự nhiên | Thềm lục địa phía Nam (bể Cửu Long, Nam Côn Sơn, Ma-lai – Thổ Chu) |
-| Kim loại | Sắt | Thái Nguyên, Yên Bái, Lào Cai, Hà Tĩnh (Thạch Khê) |
-| Kim loại | Bô-xít (quặng nhôm) | Tây Nguyên (Đắk Nông, Lâm Đồng, Gia Lai, Kon Tum), Cao Bằng |
-| Kim loại | Ti-tan | Ven biển miền Trung (từ Thanh Hóa đến Bà Rịa – Vũng Tàu, nhiều nhất ở Bình Thuận) |
-| Kim loại | Đồng, vàng, thiếc, đất hiếm | Lào Cai, Lai Châu, Cao Bằng, Quảng Nam |
+| Kim loại | Sắt | Thái Nguyên, Lào Cai, Hà Tĩnh (Thạch Khê) |
+| Kim loại | Bô-xít (quặng nhôm) | Khu vực Tây Nguyên (Lâm Đồng, Gia Lai, Quảng Ngãi), Cao Bằng |
+| Kim loại | Ti-tan | Ven biển miền Trung (từ Thanh Hóa đến TP. Hồ Chí Minh, nhiều nhất ở Lâm Đồng – khu vực Bình Thuận cũ) |
+| Kim loại | Đồng, vàng, thiếc, đất hiếm | Lào Cai, Lai Châu, Cao Bằng, TP. Đà Nẵng (khu vực Quảng Nam cũ) |
 | Phi kim loại | A-pa-tít | Lào Cai (Cam Đường) |
 | Phi kim loại | Đá vôi xi măng | Vùng núi phía Bắc, Bắc Trung Bộ (Quảng Ninh, Hải Phòng, Ninh Bình, Thanh Hóa, Nghệ An) |
 | Phi kim loại | Cát thủy tinh | Vân Đồn (Quảng Ninh), ven biển miền Trung (Khánh Hòa) |
@@ -122,7 +123,7 @@ x Quên tác động của con người khi trình bày đặc điểm chung c�
 ?? Trình bày sự phân bố của 3 loại khoáng sản có trữ lượng lớn: than đá, dầu mỏ – khí tự nhiên, bô-xít.
 => Than đá: tập trung lớn nhất ở bể than Quảng Ninh (vùng Đông Bắc).
 => Dầu mỏ và khí tự nhiên: tập trung ở các bể trầm tích ngoài thềm lục địa phía Nam (Cửu Long, Nam Côn Sơn, Ma-lai – Thổ Chu).
-=> Bô-xít: tập trung chủ yếu ở vùng Tây Nguyên (Lâm Đồng, Đắk Nông...).
+=> Bô-xít: tập trung chủ yếu ở khu vực Tây Nguyên (Lâm Đồng, Gia Lai, Quảng Ngãi...).
 ?? Việc khai thác khoáng sản không hợp lí gây ra những hậu quả gì đối với môi trường?
 => Làm biến đổi địa hình, gây sạt lở đất, sụt lún mặt đất, phá hủy thảm thực vật và rừng đầu nguồn.
 => Nước thải, bùn đỏ, bụi từ hoạt động khai khoáng làm ô nhiễm nguồn nước mặt, nước ngầm, đất và không khí xung quanh.
@@ -234,7 +235,7 @@ x Quên ghi đơn vị ($^\circ\text{C}$, $\text{mm}$), thiếu tên biểu đ�
 | Thời gian mùa lũ | Tháng 6 – 10 (đỉnh lũ tháng 8) | Tháng 9 – 12 (đỉnh lũ tháng 11) | Tháng 7 – 11 (đỉnh lũ tháng 9 – 10) |
 | Đặc điểm chế độ lũ | Lũ lên nhanh, rút chậm, thường gây ngập lụt lớn | Lũ lên rất nhanh, rút nhanh (lũ quét, ngập sâu đột ngột) | Lũ lên chậm, rút chậm, điều hòa hơn nhờ Biển Hồ (Cam-pu-chia) |
 - <b>Hồ, đầm ở Việt Nam:</b>
-- <b>Hồ tự nhiên:</b> Hình thành từ khúc uốn sông cũ (hồ Tây – Hà Nội), kiến tạo – cac-xtơ (hồ Ba Bể – Bắc Kạn), miệng núi lửa (Biển Hồ / T'Nưng – Gia Lai), đầm phá ven biển (đầm phá Tam Giang – Cầu Hai ở Thừa Thiên Huế).
+- <b>Hồ tự nhiên:</b> Hình thành từ khúc uốn sông cũ (hồ Tây – Hà Nội), kiến tạo – cac-xtơ (hồ Ba Bể – Thái Nguyên), miệng núi lửa (Biển Hồ / T'Nưng – Gia Lai), đầm phá ven biển (đầm phá Tam Giang – Cầu Hai ở TP. Huế).
 - <b>Hồ nhân tạo:</b> Chủ yếu là hồ thủy điện và hồ thủy lợi lớn như hồ Hòa Bình, Sơn La (sông Đà), Thác Bà (sông Chảy), Trị An (sông Đồng Nai), Dầu Tiếng (Tây Ninh)... có vai trò điều tiết lũ, phát điện và cấp nước tưới.
 - <b>Nước ngầm:</b> Trữ lượng khá phong phú nhưng phân bố không đều; là nguồn nước quan trọng cho sinh hoạt, nông nghiệp và công nghiệp (đặc biệt ở vùng khô hạn và mùa khô). Cần khai thác hợp lí để tránh sụt lún mặt đất và ô nhiễm.
 ### 2. Ví dụ minh hoạ
@@ -266,7 +267,7 @@ x Bỏ qua nguyên nhân "nhận $60\%$ lượng nước từ ngoài lãnh thổ
 - <i>Thuận lợi:</i> Khí hậu nhiệt đới ẩm gió mùa giúp phát triển nền nông nghiệp nhiệt đới quanh năm (tăng vụ, xen canh, gối vụ), cây trồng vật nuôi sinh trưởng nhanh, năng suất cao. Sự phân hóa khí hậu theo Bắc – Nam và theo độ cao cho phép trồng đa dạng cả cây nhiệt đới (lúa gạo, cà phê, cao su, hồ tiêu, trái cây nhiệt đới) lẫn cây cận nhiệt và ôn đới (chè, rau quả ôn đới ở Sa Pa, Đà Lạt, đồng bằng Bắc Bộ vào mùa đông).
 - <i>Khó khăn:</i> Thiên tai khí hậu diễn ra thường xuyên (bão, áp thấp nhiệt đới, mưa đá, dông lốc, rét đậm rét hại, sương muối ở miền Bắc; gió Tây khô nóng ở miền Trung; hạn hán kéo dài ở Tây Nguyên, Nam Trung Bộ); khí hậu nóng ẩm tạo điều kiện cho sâu bệnh, nấm mốc phát triển.
 - <b>Đối với phát triển du lịch:</b>
-- <i>Thuận lợi:</i> Khí hậu ấm áp, nhiều nắng tạo điều kiện phát triển du lịch biển quanh năm (đặc biệt từ Đà Nẵng trở vào). Các vùng núi cao có khí hậu mát mẻ quanh năm trở thành điểm du lịch nghỉ dưỡng nổi tiếng như <b>Sa Pa</b> (Lào Cai), <b>Tam Đảo</b> (Vĩnh Phúc), <b>Bà Nà</b> (Đà Nẵng), <b>Đà Lạt</b> (Lâm Đồng).
+- <i>Thuận lợi:</i> Khí hậu ấm áp, nhiều nắng tạo điều kiện phát triển du lịch biển quanh năm (đặc biệt từ Đà Nẵng trở vào). Các vùng núi cao có khí hậu mát mẻ quanh năm trở thành điểm du lịch nghỉ dưỡng nổi tiếng như <b>Sa Pa</b> (Lào Cai), <b>Tam Đảo</b> (Phú Thọ), <b>Bà Nà</b> (Đà Nẵng), <b>Đà Lạt</b> (Lâm Đồng).
 - <i>Khó khăn:</i> Thời tiết xấu (bão, mưa lớn, sương mù dày, rét đậm) làm gián đoạn hoạt động du lịch và gây tính mùa vụ (du lịch biển miền Bắc chủ yếu sôi động vào mùa hạ).
 ! <b>2. Vai trò của tài nguyên nước (sông, hồ, nước ngầm):</b>
 | Ngành kinh tế – đời sống | Vai trò cụ thể của tài nguyên nước |
@@ -339,16 +340,16 @@ x Nhầm nguyên nhân chính gây biến đổi khí hậu hiện nay là do t�
 ! <b>Tính chất chung của lớp phủ thổ nhưỡng Việt Nam:</b> Rất đa dạng, thể hiện rõ tính chất <b>nhiệt đới ẩm gió mùa</b> (quá trình feralit là quá trình hình thành đất chủ đạo ở vùng đồi núi thấp) và <b>phân hóa rõ rệt</b> theo địa hình, đá mẹ, khí hậu.
 - <b>Ba nhóm đất chính ở Việt Nam:</b>
 | Nhóm đất | Tỉ lệ diện tích | Phân bố chủ yếu | Đặc điểm và giá trị sử dụng |
-| <b>Đất feralit</b> | Khoảng $65\%$ diện tích đất tự nhiên | Vùng đồi núi thấp (từ $1\,600\text{–}1\,700\text{ m}$ trở xuống) trên khắp cả nước | Có màu đỏ vàng do giàu ô-xít sắt ($\text{Fe}_2\text{O}_3$) và ô-xít nhôm ($\text{Al}_2\text{O}_3$); chua, nghèo mùn (trừ đất ba-dan, đá vôi). <b>Đất feralit trên đá ba-dan</b> (Tây Nguyên, Đông Nam Bộ) tầng dày, tơi xốp, rất màu mỡ (trồng cà phê, cao su, hồ tiêu, điều). <b>Đất feralit trên đá vôi</b> (Đông Bắc, Tây Bắc, Bắc Trung Bộ) khá màu mỡ (trồng chè, cây ăn quả, lâm nghiệp). |
+| <b>Đất feralit</b> | Khoảng $65\%$ diện tích đất tự nhiên | Vùng đồi núi thấp (từ $1\,600\text{–}1\,700\text{ m}$ trở xuống) trên khắp cả nước | Có màu đỏ vàng do giàu oxide sắt ($\text{Fe}_2\text{O}_3$) và oxide nhôm ($\text{Al}_2\text{O}_3$); chua, nghèo mùn (trừ đất ba-dan, đá vôi). <b>Đất feralit trên đá ba-dan</b> (khu vực Tây Nguyên, Đông Nam Bộ) tầng dày, tơi xốp, rất màu mỡ (trồng cà phê, cao su, hồ tiêu, điều). <b>Đất feralit trên đá vôi</b> (Đông Bắc, Tây Bắc, Bắc Trung Bộ) khá màu mỡ (trồng chè, cây ăn quả, lâm nghiệp). |
 | <b>Đất phù sa</b> | Khoảng $24\%$ diện tích đất tự nhiên | Các đồng bằng: ĐB sông Hồng, ĐB sông Cửu Long, ĐB duyên hải miền Trung | Hình thành do bồi tụ của sông và biển; tầng đất dày, phì nhiêu, giàu dinh dưỡng, ít chua (trừ đất phèn, đất mặn). Gồm: đất phù sa sông (trồng lúa, hoa màu, cây ăn quả), đất phèn và đất mặn (nhiều ở ĐB sông Cửu Long – cần thau chua rửa mặn, trồng rừng ngập mặn, nuôi thủy sản), đất cát biển (duyên hải miền Trung). |
 | <b>Đất mùn núi cao</b> | Khoảng $11\%$ diện tích đất tự nhiên | Vùng núi cao trên $1\,600\text{–}1\,700\text{ m}$ (chủ yếu Hoàng Liên Sơn, khối núi cao) | Khí hậu lạnh ẩm nên chất hữu cơ phân hủy chậm, đất giàu mùn, chua; chủ yếu dùng phát triển <b>rừng phòng hộ đầu nguồn</b>, bảo vệ môi trường và đa dạng sinh học. |
 - <b>Vấn đề chống thoái hóa đất ở Việt Nam:</b>
-- <b>Các biểu hiện thoái hóa đất chính:</b> Xói mòn, rửa trôi, bạc màu (ở vùng đồi núi dốc mất rừng); phèn hóa, mặn hóa (ở đồng bằng ven biển, ĐB sông Cửu Long); khô hạn, hoang mạc hóa cục bộ (ở Nam Trung Bộ như Ninh Thuận, Bình Thuận); ô nhiễm đất (do phân bón hóa học, thuốc trừ sâu, rác thải công nghiệp – sinh hoạt).
+- <b>Các biểu hiện thoái hóa đất chính:</b> Xói mòn, rửa trôi, bạc màu (ở vùng đồi núi dốc mất rừng); phèn hóa, mặn hóa (ở đồng bằng ven biển, ĐB sông Cửu Long); khô hạn, hoang mạc hóa cục bộ (ở cực Nam Trung Bộ: nam Khánh Hòa, đông nam Lâm Đồng); ô nhiễm đất (do phân bón hóa học, thuốc trừ sâu, rác thải công nghiệp – sinh hoạt).
 - <b>Biện pháp bảo vệ và cải tạo đất:</b> Trồng rừng và bảo vệ rừng đầu nguồn; canh tác bền vững trên đất dốc (làm ruộng bậc thang, trồng cây theo đường đồng mức, nông – lâm kết hợp); thau chua rửa mặn, xây hệ thống thủy lợi; bón phân hữu cơ hợp lí, hạn chế hóa chất độc hại; xử lí rác thải, nước thải trước khi xả ra môi trường.
 ### 2. Ví dụ minh hoạ
 ?? Giải thích vì sao đất feralit ở vùng đồi núi thấp nước ta thường có màu đỏ vàng và dễ bị chua?
 => Trong điều kiện khí hậu nhiệt đới ẩm gió mùa (nhiệt độ cao, mưa lớn theo mùa), quá trình phong hóa diễn ra mạnh mẽ.
-=> Nước mưa rửa trôi mạnh các chất bazơ dễ tan ($\text{Ca}^{2+}, \text{Mg}^{2+}, \text{K}^+$) làm đất trở nên chua; đồng thời tích tụ tại chỗ các ô-xít sắt ($\text{Fe}_2\text{O}_3$) và ô-xít nhôm ($\text{Al}_2\text{O}_3$) tạo nên màu đỏ vàng đặc trưng.
+=> Nước mưa rửa trôi mạnh các chất base dễ tan ($\text{Ca}^{2+}, \text{Mg}^{2+}, \text{K}^+$) làm đất trở nên chua; đồng thời tích tụ tại chỗ các oxide sắt ($\text{Fe}_2\text{O}_3$) và oxide nhôm ($\text{Al}_2\text{O}_3$) tạo nên màu đỏ vàng đặc trưng.
 ?? Tổng diện tích đất tự nhiên của Việt Nam khoảng $331\,344\text{ km}^2$. Dựa vào tỉ lệ các nhóm đất chính (feralit $65\%$, phù sa $24\%$, mùn núi cao $11\%$), hãy ước tính diện tích của từng nhóm đất (làm tròn đến hàng đơn vị).
 => Diện tích đất feralit: $331\,344 \cdot 65\% \approx 215\,374\text{ km}^2$.
 => Diện tích đất phù sa: $331\,344 \cdot 24\% \approx 79\,523\text{ km}^2$.
@@ -405,7 +406,7 @@ x Xếp rừng trồng công nghiệp (keo, cao su) vào hệ sinh thái tự nh
 x Quên vai trò của vị trí địa lí (giao lộ các luồng di cư sinh vật) khi giải thích sự đa dạng sinh học của Việt Nam.
 ### 4. Mẹo nhớ
 > 3 cấp độ đa dạng sinh học: <b>Loài – Hệ sinh thái – Nguồn gen</b>.
-> Vườn quốc gia đầu tiên của Việt Nam: <b>Cúc Phương</b> (thành lập năm 1962, nằm trên 3 tỉnh Ninh Bình, Hòa Bình, Thanh Hóa).
+> Vườn quốc gia đầu tiên của Việt Nam: <b>Cúc Phương</b> (thành lập năm 1962, nằm trên 3 tỉnh Ninh Bình, Phú Thọ, Thanh Hóa).
 
 # Địa lí – Chương 4. Biển đảo Việt Nam
 
@@ -424,7 +425,7 @@ x Quên vai trò của vị trí địa lí (giao lộ các luồng di cư sinh 
 | <b>Vùng đặc quyền kinh tế</b> | Rộng <b>200 hải lí</b> tính từ đường cơ sở (bao gồm cả lãnh hải và vùng tiếp giáp) | Có quyền chủ quyền về thăm dò, khai thác, bảo tồn tài nguyên thiên nhiên (nước, đáy biển, lòng đất dưới đáy biển) và quyền tài phán. |
 | <b>Thềm lục địa</b> | Phần đáy biển và lòng đất dưới đáy biển kéo dài tự nhiên của lục địa (ít nhất 200 hải lí, có thể mở rộng đến 350 hải lí) | Có quyền chủ quyền về thăm dò và khai thác tài nguyên thiên nhiên trên thềm lục địa (dầu khí, khoáng sản, sinh vật định cư). |
 - <b>3. Đặc điểm tự nhiên vùng biển đảo Việt Nam:</b>
-- <b>Địa hình:</b> Đa dạng, gồm địa hình bờ biển (bờ biển bồi tụ ở đồng bằng châu thổ; bờ biển mài mòn – vũng vịnh, mũi đá ở miền Trung), địa hình <b>thềm lục địa</b> (mở rộng và nông ở vịnh Bắc Bộ và vịnh Thái Lan, thu hẹp và sâu ở miền Trung) và hệ thống <b>hơn $3\,000$ đảo lớn nhỏ</b> (đảo lớn nhất là <b>Phú Quốc</b> – Kiên Giang; tập trung nhiều đảo nhất ở vùng biển Đông Bắc; có hai quần đảo xa bờ là <b>Hoàng Sa</b> và <b>Trường Sa</b>).
+- <b>Địa hình:</b> Đa dạng, gồm địa hình bờ biển (bờ biển bồi tụ ở đồng bằng châu thổ; bờ biển mài mòn – vũng vịnh, mũi đá ở miền Trung), địa hình <b>thềm lục địa</b> (mở rộng và nông ở vịnh Bắc Bộ và vịnh Thái Lan, thu hẹp và sâu ở miền Trung) và hệ thống <b>hơn $3\,000$ đảo lớn nhỏ</b> (đảo lớn nhất là <b>Phú Quốc</b> – Đặc khu Phú Quốc, tỉnh An Giang; tập trung nhiều đảo nhất ở vùng biển Đông Bắc; có hai quần đảo xa bờ là <b>Hoàng Sa</b> và <b>Trường Sa</b>).
 - <b>Khí hậu:</b> Mang tính chất <b>nhiệt đới ẩm gió mùa hải dương</b>: nhiệt độ trung bình năm của không khí trên biển cao (khoảng $23\text{–}27^\circ\text{C}$), biên độ nhiệt nhỏ hơn đất liền; gió mùa Đông Bắc thổi vào mùa đông và gió mùa Tây Nam thổi vào mùa hạ; lượng mưa trên biển ít hơn trên đất liền ($1\,100\text{–}1\,300\text{ mm/năm}$); thường xuyên chịu ảnh hưởng của bão và áp thấp nhiệt đới.
 - <b>Hải văn:</b>
 - <i>Nhiệt độ nước biển tầng mặt:</i> trung bình năm trên $23^\circ\text{C}$.
@@ -460,7 +461,7 @@ x Quên đổi $1\text{ hải lí} = 1\,852\text{ m}$ (không phải $1\,000\tex
 - <b>Giải pháp bảo vệ môi trường biển đảo:</b> Hoàn thiện và thực thi nghiêm pháp luật về bảo vệ môi trường biển; kiểm soát chặt nguồn thải từ đất liền (nước thải sinh hoạt, công nghiệp, nông nghiệp); giảm thiểu rác thải nhựa dùng một lần; trồng và phục hồi rừng ngập mặn, bảo vệ rạn san hô; phát triển du lịch biển xanh, bền vững; nâng cao ý thức cộng đồng.
 ! <b>2. Các nguồn tài nguyên thiên nhiên biển đảo Việt Nam:</b>
 | Nhóm tài nguyên | Tiềm năng và phân bố tiêu biểu |
-| <b>Tài nguyên sinh vật</b> | Rất phong phú: hơn $2\,000$ loài cá (trên 100 loài có giá trị kinh tế), hàng trăm loài tôm, cua, mực, rong biển; có 4 ngư trường trọng điểm (Hải Phòng – Quảng Ninh; Ninh Thuận – Bình Thuận – Bà Rịa – Vũng Tàu; Cà Mau – Kiên Giang; quần đảo Hoàng Sa – Trường Sa). |
+| <b>Tài nguyên sinh vật</b> | Rất phong phú: hơn $2\,000$ loài cá (trên 100 loài có giá trị kinh tế), hàng trăm loài tôm, cua, mực, rong biển; có 4 ngư trường trọng điểm (Hải Phòng – Quảng Ninh; vùng biển Khánh Hòa – Lâm Đồng – TP. Hồ Chí Minh; Cà Mau – An Giang; quần đảo Hoàng Sa – Trường Sa). |
 | <b>Tài nguyên khoáng sản</b> | <b>Dầu mỏ và khí tự nhiên</b> trữ lượng lớn ở thềm lục địa phía Nam; <b>cát thủy tinh</b> (Quảng Ninh, Khánh Hòa); <b>ti-tan</b> (ven biển miền Trung); <b>muối biển</b> (sản xuất quanh năm ở Nam Trung Bộ như Sa Huỳnh, Cà Ná nhờ nắng nhiều, ít sông lớn đổ ra). |
 | <b>Tài nguyên du lịch</b> | Nhiều bãi biển đẹp (Trà Cổ, Sầm Sơn, Mỹ Khê, Nha Trang, Mũi Né, Phú Quốc), vũng vịnh và đảo nổi tiếng (vịnh Hạ Long – Di sản thiên nhiên thế giới, Cát Bà, Cù Lao Chàm, Lý Sơn, Côn Đảo). |
 | <b>Tài nguyên năng lượng và giao thông</b> | Tiềm năng lớn về <b>điện gió ngoài khơi</b>, năng lượng thủy triều, sóng biển; nhiều vũng vịnh nước sâu kín gió thuận lợi xây dựng cảng biển quốc tế (Hải Phòng, Cái Lân, Chân Mây, Đà Nẵng, Vân Phong, Cam Ranh, Cái Mép – Thị Vải). |
@@ -468,11 +469,11 @@ x Quên đổi $1\text{ hải lí} = 1\,852\text{ m}$ (không phải $1\,000\tex
 ?? Vì sao môi trường biển đảo lại dễ bị tổn thương và khi ô nhiễm xảy ra ở một địa phương ven biển lại ảnh hưởng đến cả vùng biển rộng lớn?
 => Nước biển luôn vận động liên tục theo sóng, thủy triều và các dòng biển nên môi trường biển có tính liên thông, không thể chia cắt; chất thải, dầu loang, rác thải nhựa nhanh chóng phát tán đi xa.
 => Nhiều hệ sinh thái biển (rạn san hô, thảm cỏ biển, rừng ngập mặn) cần hàng chục đến hàng trăm năm để hình thành, khi bị phá hủy rất khó phục hồi.
-?? Giải thích vì sao vùng biển Nam Trung Bộ (Quảng Ngãi, Ninh Thuận, Bình Thuận) lại có điều kiện tự nhiên thuận lợi nhất cả nước để phát triển nghề làm muối?
-=> Nam Trung Bộ có số giờ nắng rất cao, nhiệt độ cao quanh năm, lượng mưa ít nhất cả nước (đặc biệt Ninh Thuận, Bình Thuận), gió khô mạnh giúp nước biển bốc hơi nhanh.
+?? Giải thích vì sao vùng biển cực Nam Trung Bộ (Quảng Ngãi, Khánh Hòa, đông nam Lâm Đồng) lại có điều kiện tự nhiên thuận lợi nhất cả nước để phát triển nghề làm muối?
+=> Khu vực này có số giờ nắng rất cao, nhiệt độ cao quanh năm, lượng mưa ít nhất cả nước (đặc biệt khu vực Ninh Thuận, Bình Thuận cũ), gió khô mạnh giúp nước biển bốc hơi nhanh.
 => Khu vực này ít sông lớn đổ ra biển nên độ muối của nước biển ven bờ cao và ổn định.
 ?? Nêu tên 4 ngư trường trọng điểm của nước ta và giải thích vì sao cần phải khai thác thủy sản đi đôi với bảo vệ nguồn lợi?
-=> 4 ngư trường trọng điểm: Hải Phòng – Quảng Ninh; Ninh Thuận – Bình Thuận – Bà Rịa – Vũng Tàu; Cà Mau – Kiên Giang; quần đảo Hoàng Sa – Trường Sa.
+=> 4 ngư trường trọng điểm: Hải Phòng – Quảng Ninh; vùng biển Khánh Hòa – Lâm Đồng – TP. Hồ Chí Minh (cực Nam Trung Bộ – Đông Nam Bộ); Cà Mau – An Giang; quần đảo Hoàng Sa – Trường Sa.
 => Cần bảo vệ nguồn lợi vì nếu đánh bắt quá mức (nhất là vùng ven bờ, dùng lưới mắt nhỏ, xung điện, chất nổ) sẽ làm cạn kiệt nguồn cá tôm, mất cân bằng sinh thái và ảnh hưởng lâu dài đến sinh kế ngư dân.
 ?? Em hãy đề xuất 3 việc làm cụ thể của học sinh khi đi du lịch biển để bảo vệ môi trường biển đảo.
 => Không xả rác (đặc biệt là chai nhựa, túi ni-lông) xuống bãi biển và mặt nước; thu gom rác đúng nơi quy định.
@@ -528,7 +529,7 @@ x Quên yếu tố giao thoa văn hóa đa dân tộc (Việt – Khmer – Hoa 
 - Từ thế kỉ XVII, các <b>chúa Nguyễn</b> ở Đàng Trong đã lập ra <b>đội Hoàng Sa</b> và <b>đội Bắc Hải</b> hằng năm ra khai thác sản vật, đo đạc thủy trình, cắm mốc, dựng bia chủ quyền trên hai quần đảo Hoàng Sa và Trường Sa.
 - Thời <b>nhà Nguyễn</b> (vua Gia Long, Minh Mạng...), hoạt động đo đạc, vẽ bản đồ (<i>Đại Nam nhất thống toàn đồ</i>), dựng miếu, trồng cây, đặt bia chủ quyền tiếp tục được ghi chép rõ ràng trong <b>Châu bản triều Nguyễn</b>, <i>Phủ biên tạp lục</i> (Lê Quý Đôn), <i>Đại Nam thực lục</i>...
 - Nhiều bản đồ cổ phương Tây (từ thế kỉ XVI – XIX) và bản đồ của Trung Quốc (như <i>Hoàng triều trực tỉnh địa dư toàn đồ</i> năm 1904 chỉ vẽ cực Nam Trung Quốc đến đảo Hải Nam) đều chứng minh Hoàng Sa, Trường Sa không thuộc Trung Quốc.
-- Trong thời kì Pháp thuộc và sau năm 1954 đến nay, Nhà nước Việt Nam tiếp tục quản lí, thực thi chủ quyền liên tục đối với hai quần đảo này (nay Hoàng Sa là huyện đảo thuộc TP. Đà Nẵng; Trường Sa là huyện đảo thuộc tỉnh Khánh Hòa).
+- Trong thời kì Pháp thuộc và sau năm 1954 đến nay, Nhà nước Việt Nam tiếp tục quản lí, thực thi chủ quyền liên tục đối với hai quần đảo này (từ năm 2025 theo mô hình chính quyền địa phương 2 cấp: <b>Đặc khu Hoàng Sa</b> thuộc TP. Đà Nẵng; <b>Đặc khu Trường Sa</b> thuộc tỉnh Khánh Hòa).
 - <b>Cơ sở pháp lí hiện đại:</b>
 - <b>Công ước Liên hợp quốc về Luật Biển năm 1982 (UNCLOS 1982)</b> mà Việt Nam là thành viên (phê chuẩn năm 1994).
 - <b>Luật Biển Việt Nam năm 2012</b> quy định rõ 5 vùng biển thuộc chủ quyền, quyền chủ quyền và quyền tài phán của Việt Nam.
@@ -544,8 +545,8 @@ x Quên yếu tố giao thoa văn hóa đa dân tộc (Việt – Khmer – Hoa 
 => UNCLOS 1982 là văn kiện pháp lí quốc tế toàn diện nhất về biển ("Hiến pháp của đại dương"), xác định rõ phạm vi và quy chế của các vùng biển (nội thủy, lãnh hải, tiếp giáp lãnh hải, vùng đặc quyền kinh tế 200 hải lí, thềm lục địa).
 => Đây là cơ sở pháp lí vững chắc để Việt Nam khẳng định chủ quyền, quyền chủ quyền, quyền tài phán trên biển và đấu tranh giải quyết tranh chấp bằng biện pháp hòa bình.
 ?? Hiện nay, hai quần đảo Hoàng Sa và Trường Sa thuộc đơn vị hành chính nào của nước Cộng hòa xã hội chủ nghĩa Việt Nam?
-=> Quần đảo <b>Hoàng Sa</b>: huyện đảo Hoàng Sa, trực thuộc <b>thành phố Đà Nẵng</b>.
-=> Quần đảo <b>Trường Sa</b>: huyện đảo Trường Sa, trực thuộc <b>tỉnh Khánh Hòa</b>.
+=> Quần đảo <b>Hoàng Sa</b>: <b>Đặc khu Hoàng Sa</b>, trực thuộc <b>thành phố Đà Nẵng</b>.
+=> Quần đảo <b>Trường Sa</b>: <b>Đặc khu Trường Sa</b>, trực thuộc <b>tỉnh Khánh Hòa</b>.
 ### 3. Lỗi hay gặp
 x Nhầm đơn vị hành chính quản lí hai quần đảo: Hoàng Sa thuộc <b>TP. Đà Nẵng</b> (không phải Quảng Ngãi), Trường Sa thuộc <b>tỉnh Khánh Hòa</b> (không phải Bình Thuận).
 x Nhầm giữa "chủ quyền" (áp dụng với nội thủy, lãnh hải, các đảo) và "quyền chủ quyền" (áp dụng với vùng đặc quyền kinh tế và thềm lục địa).

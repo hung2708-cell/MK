@@ -665,7 +665,7 @@ x Nhầm thành <b>Tây Đô</b> ở Hà Nội. Đúng: Tây Đô (Thành nhà H
 - Thời kì đầu nghĩa quân gặp muôn vàn khó khăn, lực lượng mỏng, thiếu lương thực, 3 lần phải rút lên <b>núi Chí Linh</b>. Tiêu biểu là sự hi sinh anh dũng của <b>Lê Lai</b> ("Lê Lai cứu chúa", 1419) giúp Lê Lợi và bộ chỉ huy thoát vây.
 - Năm 1423, Lê Lợi chủ động đề nghị tạm hoà với quân Minh để có thời gian củng cố lực lượng và tích trữ lương thảo.
 - <b>Giai đoạn 2 (1424 – 1426) – Giải phóng Nghệ An, Tân Bình, Thuận Hoá và tiến quân ra Bắc:</b>
-- Cuối năm 1424, theo kế hoạch của tướng <b>Nguyễn Chích</b> ("đánh vào Nghệ An – nơi đất rộng người đông, hiểm yếu làm chỗ đứng chân"), nghĩa quân chuyển hướng vào Nam, giải phóng <b>Nghệ An</b>, sau đó giải phóng toàn bộ <b>Tân Bình, Thuận Hoá</b> (Quảng Bình đến Thừa Thiên Huế).
+- Cuối năm 1424, theo kế hoạch của tướng <b>Nguyễn Chích</b> ("đánh vào Nghệ An – nơi đất rộng người đông, hiểm yếu làm chỗ đứng chân"), nghĩa quân chuyển hướng vào Nam, giải phóng <b>Nghệ An</b>, sau đó giải phóng toàn bộ <b>Tân Bình, Thuận Hoá</b> (từ Quảng Trị đến TP. Huế ngày nay).
 - Tháng <b>9/1426</b>, nghĩa quân chia 3 đạo tiến quân ra Bắc, được nhân dân nhiệt liệt hưởng ứng; tháng <b>11/1426</b> lập chiến thắng vang dội tại <b>Tốt Động – Chúc Động</b>, đánh tan 5 vạn quân địch do Vương Thông chỉ huy, ép địch phải rút vào cố thủ trong thành Đông Quan (Thăng Long).
 - <b>Giai đoạn 3 (1427) – Chiến thắng Chi Lăng – Xương Giang và kết thúc thắng lợi:</b>
 - Tháng <b>10/1427</b>, nhà Minh cử 15 vạn viện binh chia hai đường sang cứu nguy cho Vương Thông: đạo chủ lực 10 vạn quân do <b>Liễu Thăng</b> chỉ huy tiến vào Lạng Sơn; đạo 5 vạn quân do <b>Mộc Thạnh</b> chỉ huy tiến theo đường sông Thao.
@@ -758,7 +758,7 @@ x Nhầm chính sách <b>quân điền</b> (chia ruộng đất công cho nông 
 ### 1. Lý thuyết trọng tâm
 - <b>Phần 1: Vương quốc Chăm-pa từ đầu thế kỉ X đến đầu thế kỉ XVI</b>
 - <b>Tình hình chính trị:</b>
-- Cuối thế kỉ IX – đầu thế kỉ X, Vương quốc Chăm-pa chuyển trọng tâm về vùng <b>In-đra-pu-ra</b> (Quảng Nam ngày nay), bước vào thời kì phát triển thịnh đạt.
+- Cuối thế kỉ IX – đầu thế kỉ X, Vương quốc Chăm-pa chuyển trọng tâm về vùng <b>In-đra-pu-ra</b> (khu vực phía nam TP. Đà Nẵng – Quảng Nam cũ ngày nay), bước vào thời kì phát triển thịnh đạt.
 - Năm <b>1000</b>, vua Chăm-pa dời đô về <b>Vi-giay-a</b> (Đồ Bàn, Bình Định ngày nay) – mở ra <b>thời kì Vi-giay-a (1000 – 1471)</b>. Chăm-pa xây dựng bộ máy nhà nước quân chủ tập quyền, mở rộng giao lưu với các nước láng giềng.
 - Quan hệ giữa Chăm-pa và Đại Việt có lúc giao hảo, liên kết chống ngoại xâm (như cùng chống quân Mông – Nguyên thế kỉ XIII; cuộc hôn nhân giữa công chúa <b>Huyền Trân</b> nhà Trần và vua Chăm-pa <b>Chế Mân</b> năm 1306 mang lại hai châu Ô, Lí cho Đại Việt), nhưng cũng có nhiều giai đoạn xảy ra xung đột biên giới.
 - Cuối thế kỉ XV (1471), sau các cuộc xung đột kéo dài, Chăm-pa suy yếu, mất vùng Vi-giay-a, lãnh thổ thu hẹp dần về phía nam (vùng Kauthara – Khánh Hoà và Panduranga – Ninh Thuận, Bình Thuận).
@@ -776,7 +776,7 @@ x Nhầm chính sách <b>quân điền</b> (chia ruộng đất công cho nông 
 - Kinh tế chủ yếu là <b>nông nghiệp trồng lúa nước quy mô nhỏ</b> kết hợp đánh bắt thuỷ sản, săn bắt, hái lượm và buôn bán trao đổi nhỏ lẻ bằng đường sông.
 - Về văn hoá: Cư dân vẫn duy trì tín ngưỡng bản địa kết hợp ảnh hưởng của <b>Hin-đu giáo</b> và <b>Phật giáo Tiểu thừa</b>; sinh sống tập trung trên các giồng đất cao ven sông rạch, sống trong nhà sàn để thích nghi với vùng sông nước.
 | Mốc thời gian | Sự kiện | Địa bàn / Nhân vật |
-| Thế kỉ X | Chăm-pa phát triển thịnh đạt tại trung tâm In-đra-pu-ra | Quảng Nam ngày nay |
+| Thế kỉ X | Chăm-pa phát triển thịnh đạt tại trung tâm In-đra-pu-ra | TP. Đà Nẵng (khu vực Quảng Nam cũ) |
 | Năm 1000 – 1471 | Thời kì Vi-giay-a – trung tâm chính trị, thương mại lớn của Chăm-pa | Đồ Bàn, cảng Thị Nại (Bình Định) |
 | Năm 1306 | Hôn nhân ngoại giao giữa vua Chế Mân và công chúa Huyền Trân | Chăm-pa – Đại Việt (châu Ô, châu Lí) |
 | Thế kỉ X – XVI | Vùng đất Nam Bộ còn hoang vu, dân cư thưa thớt, chịu ảnh hưởng lỏng lẻo của Ăng-co | Lưu vực sông Đồng Nai, sông Cửu Long |

@@ -71,7 +71,7 @@ x Dùng sai thể tích mol khí ở đkc là $22{,}4\text{ L/mol}$. Theo chươ
 
 ### 4. Mẹo nhớ
 > Bốn tính chất vật lí chung: <b>"Dẻo – Điện – Nhiệt – Ánh kim"</b>.
-> Sắt hoá trị II với acid loãng, lưu huỳnh, muối đồng; hoá trị III với khí $Cl_2$; oxit từ $Fe_3O_4$ khi cháy trong $O_2$.
+> Sắt hoá trị II với acid loãng, lưu huỳnh, muối đồng; hoá trị III với khí $Cl_2$; oxide sắt từ $Fe_3O_4$ khi cháy trong $O_2$.
 
 ## Bài 19. Dãy hoạt động hoá học
 ### 1. Lý thuyết trọng tâm

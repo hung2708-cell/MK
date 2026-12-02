@@ -191,7 +191,7 @@ x Quên rằng <b>Xiêm (Thái Lan)</b> là nước duy nhất ở Đông Nam Á
 - <b>Nguyên nhân:</b> Năm 1545, Nguyễn Kim chết, con rể là <b>Trịnh Kiểm</b> lên nắm toàn bộ binh quyền Nam triều. Lo bị hãm hại, con thứ Nguyễn Kim là <b>Nguyễn Hoàng</b> xin vào trấn thủ Thuận Hoá (1558) rồi kiêm Quảng Nam (1570), âm thầm xây dựng thế lực riêng ở phía Nam.
 - Sau khi đánh bại nhà Mạc, họ Trịnh nắm thực quyền ở Thăng Long (vua Lê chỉ còn là bù nhìn → cục diện <b>"Vua Lê – Chúa Trịnh"</b>), còn họ Nguyễn không chịu thần phục họ Trịnh → mâu thuẫn bùng phát thành chiến tranh.
 - <b>Diễn biến và kết quả:</b> Từ năm <b>1627 đến 1672</b>, hai bên đánh nhau <b>7 lần</b> vô cùng khốc liệt (chiến trường chính ở vùng Nghệ An – Quảng Bình), nhưng không bên nào tiêu diệt được bên nào.
-- Năm <b>1672</b>, hai bên lấy <b>sông Gianh</b> (Quảng Bình) làm ranh giới chia cắt đất nước suốt hơn 100 năm:
+- Năm <b>1672</b>, hai bên lấy <b>sông Gianh</b> (nay thuộc Quảng Trị – khu vực Quảng Bình cũ) làm ranh giới chia cắt đất nước suốt hơn 100 năm:
 ! <b>Đàng Ngoài</b> (từ sông Gianh trở ra Bắc): do <b>Vua Lê – Chúa Trịnh</b> cai quản. <b>Đàng Trong</b> (từ sông Gianh trở vào Nam): do <b>Chúa Nguyễn</b> cai quản.
 - <b>3. Hệ quả của các cuộc xung đột:</b>
 - <b>Tiêu cực:</b> Đất nước bị chia cắt kéo dài hơn hai thế kỉ; làng mạc bị tàn phá, ruộng đồng bỏ hoang, hàng vạn trai tráng phải đi lính, chết trận, đời sống nhân dân vô cùng khổ cực; làm suy yếu tiềm lực quốc gia.
@@ -345,7 +345,7 @@ x Nhầm Nguyễn Huệ chỉ lên ngôi sau khi đánh thắng quân Thanh. Th�
 - <b>Thương nghiệp:</b>
 - Nội thương phát triển, chợ làng, chợ phủ mọc lên khắp nơi.
 - <b>Ngoại thương phát triển rực rỡ</b> (đặc biệt ở thế kỉ XVII) nhờ chính sách mở cửa của cả chúa Trịnh và chúa Nguyễn, thu hút thương nhân Nhật Bản, Trung Quốc, Hà Lan, Anh, Bồ Đào Nha... đến buôn bán.
-! Nhiều <b>đô thị – thương cảng sầm uất</b> hình thành và phát triển rực rỡ: <b>Thăng Long (Kẻ Chợ)</b>, <b>Phố Hiến</b> (Hưng Yên – <i>"Thứ nhất Kinh Kì, thứ nhì Phố Hiến"</i>) ở Đàng Ngoài; <b>Thanh Hà</b> (Thừa Thiên Huế), <b>Hội An</b> (Quảng Nam – cảng thị quốc tế lớn nhất Đàng Trong), <b>Gia Định</b> (Sài Gòn) ở Đàng Trong. Sang thế kỉ XVIII, ngoại thương suy giảm do chính sách hạn chế của chính quyền phong kiến.
+! Nhiều <b>đô thị – thương cảng sầm uất</b> hình thành và phát triển rực rỡ: <b>Thăng Long (Kẻ Chợ)</b>, <b>Phố Hiến</b> (Hưng Yên – <i>"Thứ nhất Kinh Kì, thứ nhì Phố Hiến"</i>) ở Đàng Ngoài; <b>Thanh Hà</b> (TP. Huế), <b>Hội An</b> (TP. Đà Nẵng – cảng thị quốc tế lớn nhất Đàng Trong), <b>Gia Định</b> (TP. Hồ Chí Minh) ở Đàng Trong. Sang thế kỉ XVIII, ngoại thương suy giảm do chính sách hạn chế của chính quyền phong kiến.
 - <b>2. Tình hình tôn giáo và tín ngưỡng:</b>
 - <b>Nho giáo</b> tuy vẫn được chính quyền phong kiến duy trì trong thi cử nhưng vị thế độc tôn bị suy giảm mạnh do khủng hoảng của chế độ phong kiến.
 - <b>Phật giáo và Đạo giáo</b> có điều kiện phục hồi và phát triển trở lại; nhiều ngôi chùa lớn được xây dựng, trùng tu (chùa Thiên Mụ ở Huế, chùa Tây Phương ở Hà Nội...).

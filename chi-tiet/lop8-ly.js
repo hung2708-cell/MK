@@ -374,7 +374,7 @@ x Thấy vật $A$ hút vật $B$ rồi kết luận ngay $A$ và $B$ nhiễm đ
 - Một số loại nguồn điện phổ biến: pin (pin con ó, pin cúc áo, pin điện thoại), acquy (xe máy, ô tô), pin mặt trời (quang điện), máy phát điện (ở nhà máy thuỷ điện, nhiệt điện, điện gió).
 - <b>Vật dẫn điện và vật cách điện</b>:
 | Phân loại | Định nghĩa | Ví dụ điển hình |
-| Vật dẫn điện | Vật cho dòng điện đi qua (chứa nhiều hạt mang điện tự do) | Các kim loại (bạc, đồng, vàng, nhôm, sắt...), than chì (ruột bút chì), dung dịch muối/axit/bazơ, nước thường, cơ thể người |
+| Vật dẫn điện | Vật cho dòng điện đi qua (chứa nhiều hạt mang điện tự do) | Các kim loại (bạc, đồng, vàng, nhôm, sắt...), than chì (ruột bút chì), dung dịch muối/acid/base, nước thường, cơ thể người |
 | Vật cách điện | Vật không cho dòng điện đi qua (hầu như không có hạt mang điện tự do) | Nhựa, cao su, thuỷ tinh, sứ, gỗ khô, không khí khô, nước nguyên chất (nước cất) |
 - <b>Thí nghiệm phân biệt vật dẫn điện và vật cách điện</b>:
 - <b>Dụng cụ</b>: nguồn điện (2 pin), bóng đèn pin lắp trên đế, dây nối có hai đầu kẹp cá sấu $A$ và $B$, các vật thử (đoạn dây đồng, đinh sắt, ruột bút chì, thước nhựa, mảnh gỗ khô, thanh thuỷ tinh).
@@ -398,10 +398,10 @@ x Thấy vật $A$ hút vật $B$ rồi kết luận ngay $A$ và $B$ nhiễm đ
 => Do đó, trong dây dẫn kim loại bên ngoài nguồn điện, các electron tự do chuyển động có hướng <b>từ cực âm ($-$) sang cực dương ($+$)</b> của nguồn điện.
 ### 3. Lỗi hay gặp
 x Cho rằng mọi chất lỏng (kể cả nước cất) đều dẫn điện, hoặc nghĩ nước máy sinh hoạt là chất cách điện. Đúng: <b>nước cất</b> là chất cách điện, còn <b>nước sinh hoạt/nước mưa/nước biển</b> (có tạp chất) dẫn điện tốt.
-x Nghĩ rằng chỉ có kim loại mới dẫn điện. Sai: than chì (phi kim), dung dịch axit/bazơ/muối, cơ thể người cũng dẫn điện.
+x Nghĩ rằng chỉ có kim loại mới dẫn điện. Sai: than chì (phi kim), dung dịch acid/base/muối, cơ thể người cũng dẫn điện.
 ### 4. Mẹo nhớ
 > Dòng điện = <b>dòng chuyển dời có hướng</b> của các hạt mang điện.
-> Dẫn điện: <b>Kim loại – Than chì – Dung dịch muối/axit/bazơ</b>; Cách điện: <b>Nhựa – Cao su – Sứ – Thuỷ tinh – Gỗ khô</b>.
+> Dẫn điện: <b>Kim loại – Than chì – Dung dịch muối/acid/base</b>; Cách điện: <b>Nhựa – Cao su – Sứ – Thuỷ tinh – Gỗ khô</b>.
 
 ## Bài 22. Mạch điện đơn giản
 ### 1. Lý thuyết trọng tâm
@@ -462,7 +462,7 @@ x Khi vẽ sơ đồ mạch điện không vẽ dây dẫn vuông góc, hoặc �
 - <b>2. Tác dụng phát sáng</b>:
 - Dòng điện có thể làm phát sáng bóng đèn LED (điốt phát quang), đèn huỳnh quang, đèn neon, đèn bút thử điện mà <b>không cần làm nóng dây tóc đến nhiệt độ cao</b> (tiết kiệm điện hơn nhiều so với đèn sợi đốt).
 - <b>3. Tác dụng hoá học</b>:
-- Dòng điện đi qua dung dịch chất điện phân (dung dịch muối, axit, bazơ) gây ra các biến đổi hoá học, tách các chất ra khỏi dung dịch.
+- Dòng điện đi qua dung dịch chất điện phân (dung dịch muối, acid, base) gây ra các biến đổi hoá học, tách các chất ra khỏi dung dịch.
 - <b>Thí nghiệm minh hoạ tác dụng hoá học (điện phân dung dịch $\text{CuSO}_4$)</b>:
 - <b>Dụng cụ</b>: nguồn điện $6\ \text{V}$, hai thỏi than chì làm điện cực, cốc đựng dung dịch đồng (II) sunfat ($\text{CuSO}_4$) màu xanh lam, bóng đèn, công tắc, dây nối.
 - <b>Cách tiến hành</b>: nhúng hai thỏi than chì vào cốc dung dịch $\text{CuSO}_4$ (không chạm nhau), nối một thỏi với cực dương, một thỏi với cực âm qua công tắc và bóng đèn; đóng công tắc khoảng 5 phút rồi nhấc thỏi than nối với cực âm ra quan sát.
